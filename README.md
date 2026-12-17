@@ -1,0 +1,15 @@
+# NSSA 102 Final Project: Sentiment Analysis AI Service
+
+A lightweight, containerized sentiment analysis web application built with Gradio and Hugging Face Transformers. It classifies short English text as **POSITIVE** or **NEGATIVE** with a confidence score.
+
+## Live Demo & Docker Hub
+- **Public App URL:** https://huggingface.co/spaces/urejsa/nssa102-sentiment
+- **Docker Hub Image:** https://hub.docker.com/r/urejsa/nssa102-sentiment
+
+## Model & Guardrails
+- **Model:** `distilbert-base-uncased-finetuned-sst-2-english` (lightweight, ~260 MB)
+- **Safety & Privacy:** Enforces a 500-character input limit and stores no personal data.
+
+## How to Run Locally with Docker
+```bash
+docker run -p 7860:7860 urejsa/nssa102-sentiment:latest
