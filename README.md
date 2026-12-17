@@ -14,6 +14,8 @@ A lightweight, containerized sentiment analysis web application built with Gradi
 
 ```bash
 docker run -p 7860:7860 urejsa/nssa102-sentiment:latest
+```
+
 Then open `http://localhost:7860` in your browser.
 
 ## CONTRIBUTIONS
